@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-11-29 03:17 UTC*
+*Last updated: 2026-11-29 12:08 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Platform Engineer (Agent Release)](https://www.linkedin.com/jobs/view/4443788466/) — Netskope
+- 📍 **Location:** Taguig, National Capital Region, Philippines
+- 🕒 **Posted:** 2026-11-29
