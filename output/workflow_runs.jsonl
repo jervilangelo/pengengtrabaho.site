@@ -4721,3 +4721,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "46219771736", "timestamp": "2026-11-29T03:19:02Z", "workflow": "indeed"}
 {"job_count": 0, "run_attempt": "1", "run_id": "46220159292", "timestamp": "2026-11-29T03:23:55Z", "workflow": "hiringcafe"}
 {"job_count": 0, "run_attempt": "1", "run_id": "46222353690", "timestamp": "2026-11-29T03:53:33Z", "workflow": "ziprecruiter"}
+{"job_count": 0, "run_attempt": "1", "run_id": "46259120808", "timestamp": "2026-11-29T11:49:26Z", "workflow": "biotech"}
