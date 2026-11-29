@@ -1,5 +1,5 @@
 # 🏛 NEOGOV — State & Local Government PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-11-28 22:30 UTC*
+*Last updated: 2026-11-29 22:42 UTC*
 
 **0 new role(s)** since last run · 48 total in recent GovernmentJobs postings
 
