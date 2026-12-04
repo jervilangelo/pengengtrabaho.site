@@ -1,35 +1,23 @@
 # 🟦 Indeed — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-03 17:36 UTC*
+*Last updated: 2026-12-04 09:34 UTC*
 
-**5 new role(s)** since last run · 5 total in last 24h
+**3 new role(s)** since last run · 4 total in last 24h
 
-### [DevOps Engineer](https://ph.indeed.com/viewjob?jk=ec5dc8b06929ba78) — ING
+### [IT Network Engineer](https://ph.indeed.com/viewjob?jk=ca29df6e4942940a) — TrueNAS
 - 📍 **Location:** Makati, P00, Philippines
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Infrastructure Engineer - Network Specialist](https://ph.indeed.com/viewjob?jk=53c21463fa2bff6a) — Cepat Kredit Financing Inc.
-- 📍 **Location:** Ortigas, P00, Philippines
+- 💰 **Salary:** $85k–$120k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Technical Support Engineer II Service Proposal](https://ph.indeed.com/viewjob?jk=0e2bd094fc756c49) — Emerson
-- 📍 **Location:** Mandaluyong, P00, Philippines
+### [Network Engineer ( Enterprise Collaboration )](https://ph.indeed.com/viewjob?jk=b6f4b016352d7f7c) — Universal Access and Systems Solutions Inc
+- 📍 **Location:** Pasig, P00, Philippines
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Network Operations Specialit (NOC Engineer)](https://ph.indeed.com/viewjob?jk=846861df00a32b21) — Rising Tide Digital Inc.
-- 📍 **Location:** Makati, P00, Philippines
-- 💰 **Salary:** $35k–$40k/mo
+### [Optical Network Engineer](https://ph.indeed.com/viewjob?jk=18695648f5c944f5) — Innovatz
+- 📍 **Location:** P00, Philippines
+- 💰 **Salary:** $50k–$60k/mo
 - **Work mode:** On-site
-- **Job type:** temporary
-- 🕒 **Posted:** 2026-12-03
-
-### [Technical Support Engineer (Tier 1)](https://ph.indeed.com/viewjob?jk=67d5455be0f4be93) — Movate Philippines Inc
-- 📍 **Location:** Taguig, P00, Philippines
-- 💰 **Salary:** $20k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-12-04
