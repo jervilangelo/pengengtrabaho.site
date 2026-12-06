@@ -1,7 +1,45 @@
 {
-  "scraped_at": "2026-12-06 03:32 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-06 22:38 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Movate Philippines Inc",
+      "title": "Technical Support Engineer (Tier 1)",
+      "location": "Taguig, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=04e76052dce94020",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Movate-Philippines-Inc",
+      "date_posted": "2026-12-06",
+      "description": "**About the role**\n\nWe’re seeking a customer-focused Tier 1 Technical Support Engineer to serve as the first point of contact for customer support tickets. You’ll provide timely initial responses, resolve straightforward issues using established guidance, and escalate more complex cases with clear documentation.\n\nThis is a Tier 1 role. In-depth investigations, issue reproduction, root-cause analysis, and advanced engineering escalations are handled by the product’s technical support team.\n\n**What you’ll do:**\n\n* Respond to new support tickets within SLA and set clear customer expectations.\n* Gather relevant details, including environment, errors, logs, and business impact.\n* Categorize tickets by severity, priority, and product area.\n* Resolve routine how-to, configuration, and usage questions using knowledge-base articles, runbooks, and documented workarounds.\n* Perform basic checks of configurations, permissions, and connector status.\n* Escalate unresolved issues before SLA risk, documenting troubleshooting steps, evidence, and customer impact.\n* Keep customers updated through resolution or confirmed handoff.\n* Maintain accurate, auditable records in tools such as Zendesk, Jira, Salesforce, or ServiceNow.\n* Identify recurring issues and documentation gaps; contribute knowledge-base articles.\n* Complete structured shift handoffs.\n\n**What you’ll bring:**\n\n* Associate degree or equivalent practical experience; a technical bachelor’s degree is preferred.\n* **1–2 years of experience in technical support, SaaS support, cybersecurity support, or another technical customer-facing role.**\n* Working knowledge of cloud and SaaS fundamentals, including SSO, permissions, APIs, and reading logs or error messages.\n* Experience with a ticketing or customer-support platform.\n* A methodical, runbook-driven troubleshooting approach and good judgment about when to escalate.\n* Strong written and verbal English and a customer-first communication style.\n* Willingness to work scheduled shifts, weekends, holidays, and an on-call rotation.\n\n**Nice to have:**\n\n* Exposure to cybersecurity or data-security products, such as DSPM, DLP, CSPM, IAM, or SIEM.\n* Familiarity with AWS, Azure, or Google Cloud fundamentals.\n* Basic SQL or scripting knowledge, such as Python, Bash, or PowerShell.\n\nPay: From Php20,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Life insurance\n* Paid training\n* Pay raise\n* Work from home\n\nApplication Question(s):\n\n* How many years of experience do you have in technical support, SaaS support, or cybersecurity support?\n* Are you available to work follow-the-sun shifts, including weekends and holidays, and participate in an on-call rotation?\n* Briefly describe your experience troubleshooting SaaS issues involving permissions, SSO, APIs, connectors, or logs.\n* How much your monthly asking salary ?\n\nWork Location: Hybrid remote in Taguig",
+      "salary": "$20k/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "PHP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Movate Philippines Inc",
+      "title": "Technical Support Engineer (Tier 1)",
+      "location": "Taguig, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=04e76052dce94020",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Movate-Philippines-Inc",
+      "date_posted": "2026-12-06",
+      "description": "**About the role**\n\nWe’re seeking a customer-focused Tier 1 Technical Support Engineer to serve as the first point of contact for customer support tickets. You’ll provide timely initial responses, resolve straightforward issues using established guidance, and escalate more complex cases with clear documentation.\n\nThis is a Tier 1 role. In-depth investigations, issue reproduction, root-cause analysis, and advanced engineering escalations are handled by the product’s technical support team.\n\n**What you’ll do:**\n\n* Respond to new support tickets within SLA and set clear customer expectations.\n* Gather relevant details, including environment, errors, logs, and business impact.\n* Categorize tickets by severity, priority, and product area.\n* Resolve routine how-to, configuration, and usage questions using knowledge-base articles, runbooks, and documented workarounds.\n* Perform basic checks of configurations, permissions, and connector status.\n* Escalate unresolved issues before SLA risk, documenting troubleshooting steps, evidence, and customer impact.\n* Keep customers updated through resolution or confirmed handoff.\n* Maintain accurate, auditable records in tools such as Zendesk, Jira, Salesforce, or ServiceNow.\n* Identify recurring issues and documentation gaps; contribute knowledge-base articles.\n* Complete structured shift handoffs.\n\n**What you’ll bring:**\n\n* Associate degree or equivalent practical experience; a technical bachelor’s degree is preferred.\n* **1–2 years of experience in technical support, SaaS support, cybersecurity support, or another technical customer-facing role.**\n* Working knowledge of cloud and SaaS fundamentals, including SSO, permissions, APIs, and reading logs or error messages.\n* Experience with a ticketing or customer-support platform.\n* A methodical, runbook-driven troubleshooting approach and good judgment about when to escalate.\n* Strong written and verbal English and a customer-first communication style.\n* Willingness to work scheduled shifts, weekends, holidays, and an on-call rotation.\n\n**Nice to have:**\n\n* Exposure to cybersecurity or data-security products, such as DSPM, DLP, CSPM, IAM, or SIEM.\n* Familiarity with AWS, Azure, or Google Cloud fundamentals.\n* Basic SQL or scripting knowledge, such as Python, Bash, or PowerShell.\n\nPay: From Php20,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Life insurance\n* Paid training\n* Pay raise\n* Work from home\n\nApplication Question(s):\n\n* How many years of experience do you have in technical support, SaaS support, or cybersecurity support?\n* Are you available to work follow-the-sun shifts, including weekends and holidays, and participate in an on-call rotation?\n* Briefly describe your experience troubleshooting SaaS issues involving permissions, SSO, APIs, connectors, or logs.\n* How much your monthly asking salary ?\n\nWork Location: Hybrid remote in Taguig",
+      "salary": "$20k/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "PHP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
