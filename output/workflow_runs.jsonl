@@ -4794,3 +4794,4 @@
 {"job_count": 1, "run_attempt": "1", "run_id": "48311580338", "timestamp": "2026-12-09T13:49:04Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48328676242", "timestamp": "2026-12-09T15:12:52Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48333737758", "timestamp": "2026-12-09T15:14:38Z", "workflow": "ziprecruiter"}
+{"job_count": 0, "run_attempt": "1", "run_id": "48335601561", "timestamp": "2026-12-09T15:23:29Z", "workflow": "google_jobs"}
