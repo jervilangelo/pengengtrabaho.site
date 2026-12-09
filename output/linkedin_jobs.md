@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-09 13:49 UTC*
+*Last updated: 2026-12-09 15:12 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**0 new role(s)** since last run · 0 total in last 1h
 
-### [Network Engineer Lead 2](https://www.linkedin.com/jobs/view/4483627636/) — GCash
-- 📍 **Location:** Metro Manila
-- 🕒 **Posted:** 2026-12-09
+No new roles since the last run.
