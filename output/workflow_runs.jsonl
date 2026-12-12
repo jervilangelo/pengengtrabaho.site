@@ -4804,3 +4804,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "48742554898", "timestamp": "2026-12-11T08:11:21Z", "workflow": "google_jobs"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48743474696", "timestamp": "2026-12-11T08:17:25Z", "workflow": "hiringcafe"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48857388840", "timestamp": "2026-12-11T19:22:00Z", "workflow": "biotech"}
+{"job_count": 2, "run_attempt": "1", "run_id": "48948425363", "timestamp": "2026-12-12T07:54:31Z", "workflow": "linkedin"}
