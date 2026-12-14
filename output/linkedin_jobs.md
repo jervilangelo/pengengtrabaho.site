@@ -1,6 +1,12 @@
 # 🔥 LinkedIn — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-13 06:16 UTC*
+*Last updated: 2026-12-14 06:12 UTC*
 
-**0 new role(s)** since last run · 2 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-No new roles since the last run.
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4498034534/) — ThinkBIT Solutions
+- 📍 **Location:** Philippines
+- 🕒 **Posted:** 2026-12-14
+
+### [Sharepoint Platform Engineer](https://www.linkedin.com/jobs/view/4501550724/) — World Vision
+- 📍 **Location:** Metro Manila
+- 🕒 **Posted:** 2026-12-14
