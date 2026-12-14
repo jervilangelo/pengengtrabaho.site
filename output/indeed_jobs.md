@@ -1,11 +1,11 @@
 # 🟦 Indeed — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-13 06:16 UTC*
+*Last updated: 2026-12-14 06:12 UTC*
 
 **1 new role(s)** since last run · 1 total in last 24h
 
-### [Distribution Network Engineer](https://ph.indeed.com/viewjob?jk=3ad83388ca9e7475) — Negros Electric and Power Corporation
-- 📍 **Location:** Bacolod, P06, Philippines
-- 💰 **Salary:** $20k–$24k/mo
-- **Work mode:** On-site
+### [Tier 2 Network Engineer](https://ph.indeed.com/viewjob?jk=331c92061ba1631d) — ScalableOS
+- 📍 **Location:** Work from Home, Philippines
+- 💰 **Salary:** $60k–$80k/mo
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-12
+- 🕒 **Posted:** 2026-12-14
