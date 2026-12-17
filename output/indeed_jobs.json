@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 20:00 UTC",
+  "scraped_at": "2026-12-17 23:57 UTC",
   "total": 8,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "SupportYourApp",
@@ -18,6 +18,24 @@
       "job_type": "contract",
       "is_remote": true,
       "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Rising Tide Digital Inc.",
+      "title": "Cloud Engineer (AWS)",
+      "location": "Mandaluyong, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=ae4c0805c4e17b73",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Rising-Tide-Digital-Inc.",
+      "date_posted": "2026-12-17",
+      "description": "**Education**\n\n* Candidate must be a Bachelor's Degree graduate (or equivalent) in computer science, information technology, or mathematics\n\n**Related Work Experience**\n\n* 2+ years of experience in cloud engineering (AWS preferred).\n* Experience in several of the following areas: database architecture, ETL, business intelligence, big data, machine learning, advanced analytics\n* Knowledge (knowledgeable in the following):\n* Understanding of and experience with the six pillars of a well-architected framework\n* Experience with Microsoft 365 and Azure AD.\n* Knowledge of cloud security, administration and compliance.\n* Proficiency in scripting (Python, Bash, PowerShell).\n* Strong knowledge of Infrastructure as Code (Terraform, CloudFormation).\n\n**Certifications/Regulatory Requirements (if any)**\n\n* AWS Certified SysOps Administrator or equivalent.\n\n**Duties and Responsibilities**\n\n* Deploy and manage cloud infrastructure based on architectural designs.\n* Monitor cloud environments for performance, availability, and security.\n* Implement automation using Infrastructure as Code tools.\n* Support CI/CD pipelines and application deployments.\n* Troubleshoot infrastructure and deployment issues.\n* Collaborate with the Cloud Architect to align implementations with strategic goals.\n\nPay: Php45,000.00 - Php50,000.00 per month\n\nBenefits:\n\n* Health insurance\n\nApplication Question(s):\n\n* Okay for a 6-month contract (possible for extension depending on the performance/project)?\n* Expected Salary:\n\nExperience:\n\n* Cloud Engineer: 2 years (Required)\n* ETL: 2 years (Required)\n\nWork Location: In person",
+      "salary": "$45k–$50k/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "PHP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
       "emails": "",
       "ats": "Indeed"
     },
@@ -40,15 +58,15 @@
       "ats": "Indeed"
     },
     {
-      "company": "Rising Tide Digital Inc.",
-      "title": "Cloud Engineer (AWS)",
-      "location": "Mandaluyong, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=ae4c0805c4e17b73",
+      "company": "Accion Labs",
+      "title": "End User Support (IT Support Engineer) L2",
+      "location": "Quezon City, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=a8b53abceac32949",
       "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Rising-Tide-Digital-Inc.",
+      "company_url": "https://ph.indeed.com/cmp/Accion-Labs",
       "date_posted": "2026-12-17",
-      "description": "**Education**\n\n* Candidate must be a Bachelor's Degree graduate (or equivalent) in computer science, information technology, or mathematics\n\n**Related Work Experience**\n\n* 2+ years of experience in cloud engineering (AWS preferred).\n* Experience in several of the following areas: database architecture, ETL, business intelligence, big data, machine learning, advanced analytics\n* Knowledge (knowledgeable in the following):\n* Understanding of and experience with the six pillars of a well-architected framework\n* Experience with Microsoft 365 and Azure AD.\n* Knowledge of cloud security, administration and compliance.\n* Proficiency in scripting (Python, Bash, PowerShell).\n* Strong knowledge of Infrastructure as Code (Terraform, CloudFormation).\n\n**Certifications/Regulatory Requirements (if any)**\n\n* AWS Certified SysOps Administrator or equivalent.\n\n**Duties and Responsibilities**\n\n* Deploy and manage cloud infrastructure based on architectural designs.\n* Monitor cloud environments for performance, availability, and security.\n* Implement automation using Infrastructure as Code tools.\n* Support CI/CD pipelines and application deployments.\n* Troubleshoot infrastructure and deployment issues.\n* Collaborate with the Cloud Architect to align implementations with strategic goals.\n\nPay: Php45,000.00 - Php50,000.00 per month\n\nBenefits:\n\n* Health insurance\n\nApplication Question(s):\n\n* Okay for a 6-month contract (possible for extension depending on the performance/project)?\n* Expected Salary:\n\nExperience:\n\n* Cloud Engineer: 2 years (Required)\n* ETL: 2 years (Required)\n\nWork Location: In person",
-      "salary": "$45k–$50k/mo",
+      "description": "**Qualifications:**\n\n* Graduate of IT, Computer Science, or any related course.\n* **3+ years of experience in EUC Support, IT Support, Desktop Support, or IT Service Desk.**\n* Experience troubleshooting Windows, Microsoft 365, and computer-related issues.\n* **Familiar with Active Directory, user access management, and basic network troubleshooting.**\n* Experience handling escalated IT issues and resolving technical problems independently.\n* Good communication, problem-solving, and customer service skills.\n* Must be willing for work onsite at Diliman, Quezon City **(non negotiable)**\n* **Day Shift (09:00 am to 06:00 pm) - Monday to Friday**\n\n**Responsibilities**\n\n* Handle escalated IT support requests from Level 1 teams and employees.\n* Troubleshoot laptop, desktop, operating system, and software issues.\n* Assist employees with Microsoft 365, Outlook, Teams, and account-related concerns.\n* Install, configure, and maintain employee computers and IT equipment.\n* Assist with Active Directory account management and user access requests.\n* Monitor support tickets and ensure issues are resolved within agreed timelines.\n* Coordinate with infrastructure, network, and other IT teams for unresolved issues.\n* Perform routine computer maintenance, software updates, and troubleshooting.\n* Document technical issues, solutions, and common problems for future reference.\n\nPay: Php40,000.00 - Php45,000.00 per month\n\nBenefits:\n\n* Additional leave\n* Company Christmas gift\n* Company events\n* Free parking\n* Health insurance\n* Life insurance\n* On-site parking\n* Opportunities for promotion\n* Paid training\n* Pay raise\n* Promotion to permanent employee\n\nApplication Question(s):\n\n* Can you start immediately? If No, please indicate rendering notices\n\nExperience:\n\n* End Support Engineer (IT Support Engineer): 3 years (Preferred)\n\nWork Location: In person",
+      "salary": "$40k–$45k/mo",
       "salary_source": "direct_data",
       "salary_currency": "PHP",
       "job_type": "fulltime",
@@ -72,24 +90,6 @@
       "job_type": "",
       "is_remote": true,
       "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Accion Labs",
-      "title": "End User Support (IT Support Engineer) L2",
-      "location": "Quezon City, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=a8b53abceac32949",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Accion-Labs",
-      "date_posted": "2026-12-17",
-      "description": "**Qualifications:**\n\n* Graduate of IT, Computer Science, or any related course.\n* **3+ years of experience in EUC Support, IT Support, Desktop Support, or IT Service Desk.**\n* Experience troubleshooting Windows, Microsoft 365, and computer-related issues.\n* **Familiar with Active Directory, user access management, and basic network troubleshooting.**\n* Experience handling escalated IT issues and resolving technical problems independently.\n* Good communication, problem-solving, and customer service skills.\n* Must be willing for work onsite at Diliman, Quezon City **(non negotiable)**\n* **Day Shift (09:00 am to 06:00 pm) - Monday to Friday**\n\n**Responsibilities**\n\n* Handle escalated IT support requests from Level 1 teams and employees.\n* Troubleshoot laptop, desktop, operating system, and software issues.\n* Assist employees with Microsoft 365, Outlook, Teams, and account-related concerns.\n* Install, configure, and maintain employee computers and IT equipment.\n* Assist with Active Directory account management and user access requests.\n* Monitor support tickets and ensure issues are resolved within agreed timelines.\n* Coordinate with infrastructure, network, and other IT teams for unresolved issues.\n* Perform routine computer maintenance, software updates, and troubleshooting.\n* Document technical issues, solutions, and common problems for future reference.\n\nPay: Php40,000.00 - Php45,000.00 per month\n\nBenefits:\n\n* Additional leave\n* Company Christmas gift\n* Company events\n* Free parking\n* Health insurance\n* Life insurance\n* On-site parking\n* Opportunities for promotion\n* Paid training\n* Pay raise\n* Promotion to permanent employee\n\nApplication Question(s):\n\n* Can you start immediately? If No, please indicate rendering notices\n\nExperience:\n\n* End Support Engineer (IT Support Engineer): 3 years (Preferred)\n\nWork Location: In person",
-      "salary": "$40k–$45k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
       "emails": "",
       "ats": "Indeed"
     },
@@ -148,24 +148,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "CloudPSO",
-      "title": "DevOps Engineer – Philippines",
-      "location": "Work from Home, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=4e55655c221d0e8a",
-      "direct_url": "https://cloudpso.zohorecruit.com/jobs/Careers/688601000024466011/DevOps-Engineer-Philippines?source=Indeed",
-      "company_url": "https://ph.indeed.com/cmp/Cloudpso",
-      "date_posted": "2026-12-17",
-      "description": "This is a remote position.\n\nJob location: Philippines (remote or other arrangements as agreed)\n  \nIndustry: IT Services\n  \nExperience: 4+ years\n  \nWorking hours and engagement: Project-dependent; some assignments require US business-hour overlap.\n  \n  \nAbout CloudPSO\n  \nCloudPSO Inc. is a US-based technology services company delivering IT outsourcing, managed services, cloud, cybersecurity, software development, and AI solutions to enterprise customers.\n  \n  \nJob overview\n  \nBuild automated delivery pipelines and maintain dependable, scalable infrastructure for software teams. CloudPSO welcomes applications from qualified Philippines-based professionals for upcoming client and internal projects. Applying does not guarantee an immediate assignment or offer.\n  \n  \nKey responsibilities\n  \n\n* Design and maintain CI/CD pipelines with testing, security checks, and approval controls.\n* Automate infrastructure provisioning and configuration using infrastructure as code.\n* Operate containerized workloads and troubleshoot deployment and runtime failures.\n* Improve observability, incident response, and release reliability.\n\n  \nRequired qualifications and skills\n  \n\n* Hands-on CI/CD using tools such as GitHub Actions, GitLab CI, or Azure DevOps.\n* Strong Linux, scripting, Docker, infrastructure-as-code, and cloud fundamentals.\n* Experience with production monitoring, secrets management and deployment troubleshooting.\n* Strong verbal and written English, practical problem-solving, and the ability to work collaboratively with distributed teams.\n\n  \nPreferred qualifications\n  \n\n* Kubernetes, Terraform, Helm, GitOps, SRE practices, or cloud certification.\n\n  \nHow to apply\n  \nSubmit your updated résumé, relevant project experience, availability, work-hour preferences, and compensation expectations. Selected applicants may be contacted for HR screening and a practical technical assessment when an appropriate opportunity is identified.\n\nApply on the CloudPSO careers site: https://app.cloudpso.com/jobs/66?source=zoho",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
