@@ -1,37 +1,17 @@
 # 🟦 Indeed — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-17 10:36 UTC*
+*Last updated: 2026-12-17 19:55 UTC*
 
-**5 new role(s)** since last run · 9 total in last 24h
+**2 new role(s)** since last run · 7 total in last 24h
 
-### [Cloud Engineer (AWS)](https://ph.indeed.com/viewjob?jk=ae4c0805c4e17b73) — Rising Tide Digital Inc.
-- 📍 **Location:** Mandaluyong, P00, Philippines
-- 💰 **Salary:** $45k–$50k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
-
-### [Site Reliability Engineer | 12-month FTC](https://ph.indeed.com/viewjob?jk=d7f9ad46b91e78b9) — AMCS Group
-- 📍 **Location:** Cebu City, P07, Philippines
-- **Work mode:** On-site
+### [(C1 English) Cloud Support Engineer (remotely)](https://ph.indeed.com/viewjob?jk=117c9e20521e4dc3) — SupportYourApp
+- 📍 **Location:** P03, Philippines
+- **Work mode:** Remote in-state eligible
 - **Job type:** contract
 - 🕒 **Posted:** 2026-12-17
 
-### [Network Engineer](https://ph.indeed.com/viewjob?jk=c9c3bbb0529bd604) — FEAREX Technologies
-- 📍 **Location:** Makati, P00, Philippines
-- 💰 **Salary:** $25k–$30k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
-
-### [Network Engineer (Python & Ansible)](https://ph.indeed.com/viewjob?jk=f45db2030fd50741) — Accion Labs
+### [End User Support (IT Support Engineer) L2](https://ph.indeed.com/viewjob?jk=a8b53abceac32949) — Accion Labs
 - 📍 **Location:** Quezon City, P00, Philippines
-- 💰 **Salary:** $80k–$100k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
-
-### [NOC Engineer](https://ph.indeed.com/viewjob?jk=0f6d7daef0be3283) — Commsec Inc
-- 📍 **Location:** Pasay, P00, Philippines
+- 💰 **Salary:** $40k–$45k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-17
