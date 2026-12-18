@@ -4843,3 +4843,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "50154848278", "timestamp": "2026-12-17T20:52:07Z", "workflow": "hiringcafe"}
 {"job_count": 0, "run_attempt": "1", "run_id": "50184870387", "timestamp": "2026-12-17T23:57:07Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "50188300941", "timestamp": "2026-12-18T00:00:33Z", "workflow": "hiringcafe"}
+{"job_count": 0, "run_attempt": "1", "run_id": "50196280159", "timestamp": "2026-12-18T00:53:26Z", "workflow": "ziprecruiter"}
