@@ -1,6 +1,11 @@
 # 🟦 Indeed — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-20 22:52 UTC*
+*Last updated: 2026-12-21 02:42 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new roles since the last run.
+### [Technical Support Engineer](https://ph.indeed.com/viewjob?jk=125b414f24df3e1d) — Lumicare Pty Ltd
+- 📍 **Location:** Angeles, P03, Philippines
+- 💰 **Salary:** $25k–$30k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-20
