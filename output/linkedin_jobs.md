@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-21 02:42 UTC*
+*Last updated: 2026-12-21 05:50 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Platform Engineer](https://www.linkedin.com/jobs/view/4504550836/) — Arup
+- 📍 **Location:** Manila, National Capital Region, Philippines
+- 🕒 **Posted:** 2026-12-21
