@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 04:18 UTC",
-  "total": 7,
-  "new_count": 2,
+  "scraped_at": "2026-12-22 10:50 UTC",
+  "total": 5,
+  "new_count": 0,
   "jobs": [
     {
       "company": "We Support Incorporated",
@@ -37,42 +37,6 @@
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Rising Tide Digital Inc.",
-      "title": "Cloud Engineer (With AWS experience)",
-      "location": "Mandaluyong, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=dcc35acd21fb768e",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Rising-Tide-Digital-Inc.",
-      "date_posted": "2026-12-21",
-      "description": "**Education**\n\n* Candidate must be a Bachelor's Degree graduate (or equivalent) in computer science, information technology, or mathematics\n\n**Related Work Experience**\n\n* **At least 2+ years** of experience in cloud engineering (AWS preferred).\n* Experience in several of the following areas: database architecture, ETL, business intelligence, big data, machine learning, advanced analytics\n* Knowledge (knowledgeable in the following):\n* Understanding of and experience with the six pillars of a well-architected framework\n* Experience with Microsoft 365 and Azure AD.\n* Knowledge of cloud security, administration and compliance.\n* Proficiency in scripting (Python, Bash, PowerShell).\n* Strong knowledge of Infrastructure as Code (Terraform, CloudFormation).\n\n**Responsibilities:**\n\n* Deploy and manage cloud infrastructure based on architectural designs.\n* Monitor cloud environments for performance, availability, and security.\n* Implement automation using Infrastructure as Code tools.\n* Support CI/CD pipelines and application deployments.\n* Troubleshoot infrastructure and deployment issues.\n* Collaborate with the Cloud Architect to align implementations with strategic goals.\n\nWork Location: In person",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "contract",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Arup",
-      "title": "Platform Engineer",
-      "location": "Manila, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=3249861675eb9df6",
-      "direct_url": "https://jobs.arup.com/jobs/platform-engineer-37983",
-      "company_url": "https://ph.indeed.com/cmp/Arup",
-      "date_posted": "2026-12-21",
-      "description": "#### **Manila, -, Philippines**\n\nData Engineering\n\nCorporate Services\n\n  \n\nMAN000143 Requisition #\n\n**Joining Arup**\n\nArup’s purpose, shared values and collaborative approach has set us apart for over 75 years, guiding how we shape a better world.\n\nOur Digital Technology Group builds and runs the cloud platforms and shared services behind Arup’s data, analytics and digital products – and we’re looking for a Platform Engineer to help take them further.\n\n**Watch this short clip to discover how Arup are shaping a better world and how you could be a part of it!**\n\n  \n\n**The Opportunity**\n\nAt Arup, you belong to an extraordinary collective – in which we encourage individuality to thrive. Our strength comes from how we respect, share and connect our diverse experiences, perspectives and ideas. You will have the opportunity do socially useful work that has meaning – to Arup, to your career, to our members and to the clients and communities we serve0\n\n* Build and run secure, scalable cloud infrastructure and shared platform services used by teams across Arup.\n* Automate everything you can – Infrastructure as Code in Terraform, CI/CD pipelines and self-service tooling.\n* Improve reliability and security through monitoring, incident response and sensible governance.\n* Work alongside platform engineers, data engineers and architects, with real scope to shape how we engineer.\n\n**Did you know:** Our Digital Technology team are proud prior winners of the IT Team of the Year for at the Chartered Institute of IT’s UK IT Industry Awards.\n\n**Is this role right for you?**\n\n* You have experience in platform engineering, DevOps or cloud engineering, supporting production workloads.\n* You’re hands-on with a major cloud (AWS, Azure or GCP) and with Infrastructure as Code, ideally Terraform.\n* You’re confident with Git and CI/CD (GitHub Actions, Azure DevOps) and script your way out of repetitive work, ideally in Python.\n* You’ve worked with containers or serverless, monitoring and alerting, and you keep security front of mind.\n\nYou enjoy collaborating, keep learning, and can explain technical ideas to non-technical colleagues.\n\n**What we offer you**\n\nAt Arup, we care about each member’s success, so we can grow together.\n\nGuided by our values, we provide an attractive total reward package that recognises the contribution of each of our members to our shared success. As well as competitive, fair and equitable pay, we offer a career in which all of our members can belong, grow and thrive – through benefits that support health and wellbeing, a wide range of learning opportunities and many possibilities to have an impact through the work they do.\n\n* We are owned in trust on behalf of our members, giving us the freedom, with personal responsibility, to set our own direction and choose work that aligns with our purpose and adds to Arup’s legacy. Our members collaborate on ambitious projects to deliver remarkable outcomes for our clients and communities. Profit Share is a key part of our reward, enabling members to share in the results of our collective efforts.\n* We care about you and want you to perform at your best, which is why we offer one of the most competitive benefits packages in our sector.\n* As a member organisation, everyone shares in our success through a global profit share scheme (payments are dependent on the firm’s financial performance).\n* We also provide private medical insurance, Life assurance, Accident insurance and Income protection cover. In addition, you’ll have access to flexible benefits to help you look after all aspects of your wellbeing and give you the freedom and flexibility to find the best solutions for you, your family, and your individual needs.\n\n**Different people, shared values**\n\nArup is an equal opportunity employer that actively promotes and nurtures a diverse and inclusive workforce. We welcome applications from individuals of all backgrounds, regardless of age (within legal limits), gender identity or expression, marital status, disability, neurotype or mental health, race or ethnicity, faith or belief, sexual orientation, socioeconomic background, and whether you’re pregnant or on family leave. We are an open environment that embraces diverse experiences, perspectives, and ideas – this drives our excellence.\n\nGuided by our values and alignment with the UN Sustainable Development Goals, we create and contribute to equitable spaces and systems, while cultivating a sense of belonging for all. Our internal employee networks support our inclusive culture: from race, ethnicity and cross-cultural working to gender equity and LGBTQ+ and disability inclusion – we aim to create a space for you to express yourself and make a positive difference. Discover more about Life at Arup\n\nWe are committed to making our recruitment process and workplaces accessible to all candidates. Please email Kat.Falepau@arup.com to let us know if you need any assistance or reasonable adjustments throughout your application or interview process, and/or to perform the essential functions of the role. We will do everything we can to support you.\n\n**Our Application Process**\n\nTo understand what to expect next, please visit our Application Process page. Our aim is to make this process as streamlined and easy as possible for our applicants.\n\nStay safe online - Arup will never ask for payment or your bank details as part of our recruitment process",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "Kat.Falepau@arup.com",
       "ats": "Indeed"
     },
     {
@@ -130,42 +94,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "We Support Incorporated",
-      "title": "Cloud Operations Engineer",
-      "location": "Makati, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=d03344ad94818363",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/We-Support-Incorporated-2",
-      "date_posted": "2026-12-22",
-      "description": "Contract Duration: **3 months, with a possibility of extension depending on the team's needs**\n\n***Qualifications:***\n\n* Bachelor's degree in Information Technology, Computer Science, Computer Engineering, or a related field.\n* At least 3 **years of relevant work experience** in cloud operations, AWS infrastructure administration, cloud support, or infrastructure management.\n* Hands-on experience in managing, monitoring, and maintaining AWS cloud infrastructure and services.\n* Knowledge of AWS services, particularly EC2, EKS, EFS, RDS, S3, VPC, and IAM.\n* Experience in cloud infrastructure monitoring, performance optimization, capacity planning, and resource utilization.\n* Knowledge of incident management, troubleshooting, root cause analysis, and problem resolution.\n* Familiarity with cloud security configurations, access controls, security groups, IAM permissions, and vulnerability management.\n* Understanding of cloud security practices, including logging, monitoring, encryption, and network security.\n* Ability to investigate and resolve infrastructure incidents, service interruptions, and operational issues.\n* Good analytical, problem-solving, communication, and coordination skills.\n* Ability to work with technical teams, application owners, vendors, and service providers.\n\n**Job Description:**\n\n* Ensure the availability, reliability, performance, security, and operational efficiency of cloud-hosted systems, services, and infrastructure.\n* Perform proactive monitoring, incident management, operational maintenance, and continuous improvement of cloud infrastructure.\n* Support cloud infrastructure operations, including compute, storage, network, monitoring, security, and cloud resource management.\n* Ensure that operational activities comply with established IT policies, security standards, and service levels.\n\n**Principal Duties & Responsibilities:**\n\n* Perform day-to-day operational management and administration of AWS cloud infrastructure, ensuring availability, stability, performance, and operational reliability.\n* Monitor and manage AWS services and resources, including EC2, EKS, EFS, RDS, S3, VPC, IAM, and other cloud infrastructure components.\n* Monitor cloud infrastructure availability, performance, capacity, resource utilization, and operational health using AWS monitoring and management tools.\n* Identify, investigate, troubleshoot, and resolve cloud infrastructure incidents, service interruptions, performance issues, and operational anomalies.\n* Perform incident analysis, root cause investigation, and corrective actions to prevent the recurrence of infrastructure-related incidents.\n* Coordinate with internal technical teams, application owners, vendors, and service providers in resolving cloud-related incidents and technical issues.\n* Monitor and review AWS security configurations, access controls, security groups, network configurations, IAM permissions, and cloud infrastructure vulnerabilities.\n* Support cloud security remediation activities, including configuration corrections, vulnerability remediation, and infrastructure hardening.\n* Assist in the investigation, containment, remediation, and recovery of cloud infrastructure security incidents.\n* Ensure proper implementation of security controls, including access management, logging, monitoring, encryption, and network security.\n\nExperience:\n\n* cloud operation, AWS infrastructure admin, cloud support: 3 years (Required)\n\nWork Location: In person",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "contract",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "We Support Incorporated",
-      "title": "Cloud DevOps Engineer",
-      "location": "Makati, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=28b61e281ab5fd74",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/We-Support-Incorporated-2",
-      "date_posted": "2026-12-22",
-      "description": "Contract Duration: **3 months, with a possibility of extension depending on the team's needs**  \nUnit/Department: Information and Technology Division\n\n**Qualifications**\n\n* Bachelor's degree in Information Technology, Computer Science, Computer Engineering, or a related field.\n* At least 3 **years of relevant work experience** in DevOps engineering, CI/CD pipeline management, cloud infrastructure, or deployment automation.\n* Hands-on experience in DevOps practices, CI/CD pipeline development, and deployment automation.\n* Knowledge of Amazon Web Services (AWS) and cloud infrastructure management.\n* Experience with containerization and orchestration technologies, particularly Docker and Kubernetes.\n* Familiarity with Amazon Elastic Kubernetes Service (EKS) and Amazon Elastic Container Service (ECS).\n* Experience with Helm charts, container images, configuration files, and deployment workflows.\n* Knowledge of automated testing, code scanning, dependency scanning, and container image vulnerability scanning.\n* Experience with configuration management, infrastructure automation, and deployment orchestration.\n* Familiarity with monitoring, logging, and observability tools for application and infrastructure environments.\n* Understanding of application security, release management, deployment approvals, and change management procedures.\n* Ability to troubleshoot deployment failures, container issues, pod failures, and application runtime problems.\n* Good analytical, problem-solving, communication, and collaboration skills.\n\n**Job Description:**\n\n* Design, develop, implement, and maintain automated deployment processes, continuous integration and continuous delivery (CI/CD) pipelines, infrastructure automation, and cloud-native engineering solutions.\n* Manage and optimize infrastructure within an Amazon Web Services (AWS) environment.\n* Bridge software development and IT infrastructure operations by enabling efficient, reliable, secure, and repeatable application deployment and infrastructure management.\n* Focus on automating application delivery, infrastructure provisioning, configuration management, deployment orchestration, containerization, and release management.\n* Improve deployment efficiency, system reliability, scalability, and operational consistency.\n\n**Principal Duties & Responsibilities:**\n\n* Implement automated validation, testing, and deployment controls to improve application delivery quality and minimize deployment-related risks.\n* Implement automated environment setup, configuration, and deployment processes to ensure consistency across cloud environments.\n* Implement and manage container deployment workflows and orchestration processes using Amazon Elastic Kubernetes Service (EKS) and Elastic Container Service (ECS).\n* Develop and maintain container images, Dockerfiles, deployment manifests, Helm charts, and related configuration files.\n* Implement container image management, version control, vulnerability scanning, and image security practices.\n* Troubleshoot container build failures, deployment issues, pod failures, and application runtime configuration problems.\n* Implement configuration management and automation tools to ensure consistency across development, testing, staging, and production environments.\n* Implement automated code scanning, dependency scanning, container image scanning, and vulnerability assessment tools.\n* Implement security gates and approval controls within deployment pipelines to prevent unauthorized or non-compliant releases.\n* Support release scheduling, deployment approvals, implementation plans, and post-deployment validation in accordance with Change Management procedures.\n* Implement and maintain monitoring, logging, and observability solutions for application deployments, CI/CD pipelines, and cloud-native workloads.\n* Implement automation and deployment practices that improve application availability, scalability, performance, and reliability.\n* Support application scaling and workload management through container orchestration and cloud-native deployment capabilities.\n\nExperience:\n\n* DevOps engineering, CI/CD pipeline management: 3 years (Required)\n\nWork Location: In person",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "contract",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
