@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 20:53 UTC",
-  "total": 5,
-  "new_count": 3,
+  "scraped_at": "2026-12-23 20:55 UTC",
+  "total": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Accion Labs",
@@ -74,80 +74,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Indeed"
-    },
-    {
-      "company": "Office Beacon (Philippines) Inc",
-      "title": "IT Support Engineer",
-      "location": "Clark Freeport Zone, P03, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=1fc5284cb68913b3",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Office-Beacon-(philippines)-Inc",
-      "date_posted": "2026-12-22",
-      "description": "**Job Description**\n\n* Manage hardware assets and maintain and update the inventory system.\n* Track devices assigned to employees.\n* Assist with physical inventory activities.\n* Set up and deploy new PCs and other hardware requests.\n* Troubleshoot hardware issues, provide necessary recommendations to authorized personnel, and replace defective parts as needed.\n* Prepare and provide hardware accountability documents.\n* Implement system data backups.\n* Develop and maintain documentation for support procedures and troubleshooting guides.\n* Create support SOPs and update the knowledge base.\n* Ensure timely ticket resolution and closure, and escalate unresolved issues when necessary.\n* Review and verify clearance forms of resigned employees before processing their release.\n* Track device lifecycles, warranties, and replacements.\n* Respond to email follow-ups and escalations in a timely manner.\n* Assist IT teams, including Systems Administrators and Network Administrators, with IT projects.\n* Provide escalated technical support to end-users.\n* Assist with minor network-related issues and escalate major incidents to the Network Team when necessary.\n\n**Qualifications**\n\n* Bachelor's degree or equivalent in Information Technology.\n* Minimum of 1–2 years of experience in IT Support or a related role.\n* Knowledge of computer hardware troubleshooting.\n* Proficiency in Windows OS.\n* Basic knowledge of Mac OS.\n* Basic knowledge of LAN/WAN.\n* Eagerness to learn and adapt in a fast-paced environment.\n* Ability to work independently and collaboratively as part of a team.\n* Ability to maintain the confidentiality of company information.\n* Strong motivation and initiative in problem-solving.\n* Strong analytical and problem-solving skills.\n* Willingness to work on a graveyard shift and rotating shifts.\n\nBenefits:\n\n* Company events\n* Free parking\n* On-site parking\n* Paid training\n\nWork Location: In person",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Accion Labs",
-      "title": "Junior DevOps Engineer",
-      "location": "Quezon City, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=6e4ee552025f9dc8",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Accion-Labs",
-      "date_posted": "2026-12-23",
-      "description": "**Job Responsibilities**\n\n* Monitor DevOps environments and assist in identifying system or infrastructure issues.\n* Perform routine system administration, maintenance, and updates in Linux/Unix environments.\n* Assist in managing system configurations and deployment activities using Ansible.\n* Read, modify, and maintain basic Python scripts for routine automation tasks.\n* Support privileged account management, access monitoring, and related PAM activities.\n* Troubleshoot basic system, configuration, and automation-related issues.\n* Coordinate with the DevOps team to resolve technical issues and support ongoing improvements.\n* Maintain technical documentation, scripts, and records of completed activities.\n\n**Qualifications**\n\n* Bachelor's degree in IT, Computer Science, or a related field.\n* **2–5 years of relevant experience in DevOps, IT infrastructure, or system administration.**\n* Basic knowledge of Python scripting and Ansible/Terraform automation.\n* Knowledge of Linux/Unix, system administration, and DevOps practices.\n* Familiarity with access management; PAM experience is an advantage.\n* Good communication, troubleshooting, and problem-solving skills.\n\nPay: Php60,000.00 - Php75,000.00 per month\n\nBenefits:\n\n* Additional leave\n* Company Christmas gift\n* Company events\n* Employee discount\n* Free parking\n* Health insurance\n* Life insurance\n* On-site parking\n* Opportunities for promotion\n* Paid training\n* Pay raise\n* Promotion to permanent employee\n* Work from home\n\nExperience:\n\n* DevOps: 2 years (Preferred)\n* Python: 1 year (Preferred)\n* Ansible: 1 year (Preferred)\n\nWork Location: In person",
-      "salary": "$60k–$75k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "KuddleandCo",
-      "title": "Network Engineer",
-      "location": "Cebu City, P07, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=92fcfec71b03303b",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Kuddleandco",
-      "date_posted": "2026-12-23",
-      "description": "**JOB DESCRIPTION**\n\n**Network Engineer**\n\n**Department:** IT Systems & Infrastructure\n\n**Location:** Cebu, Philippines\n\n**Employment Type:** Full-Time\n\n**Job Summary**\n\nWe are looking for a skilled and hands-on Network Engineer to manage, maintain, and support our network infrastructure across company operations. The ideal candidate should have solid knowledge of Fortinet technologies, network configuration, structured cabling, and network troubleshooting.\n\nThis role requires a combination of remote network administration and onsite technical support, including the ability to travel to company sites within Cebu for network installations, maintenance, and troubleshooting.\n\n**Key Responsibilities**\n\n**Network Infrastructure & Administration**\n\n* Configure, manage, and maintain FortiGate firewalls and Fortinet network security solutions.\n* Perform network configuration, monitoring, and troubleshooting.\n* Manage network switches, VLANs, routing, IP addressing, DHCP, DNS, and LAN/WAN connectivity.\n* Maintain network availability, security, and performance.\n* Implement and support ISP connectivity and network redundancy.\n\n**Structured Cabling & Physical Infrastructure**\n\n* Perform network cabling, wiring, installation, and termination.\n* Install, organize, and maintain UTP cables, patch panels, network racks, and related infrastructure.\n* Perform cable testing, labeling, and troubleshooting.\n* Support network equipment installation, relocation, and deployment.\n* Ensure proper cable management and compliance with infrastructure standards.\n\n**Network Security & Troubleshooting**\n\n* Troubleshoot network connectivity issues, firewall policies, VPN connectivity, and routing problems.\n* Configure and maintain site-to-site and remote-access VPNs.\n* Monitor network performance and investigate outages.\n* Implement network security policies and access controls.\n* Conduct preventive maintenance and firmware upgrades.\n\n**Onsite & Hybrid Support**\n\n* Provide remote network administration and technical support.\n* Conduct onsite network installation, troubleshooting, and maintenance.\n* Travel to company locations within Cebu when required.\n* Coordinate with IT Support, vendors, and ISP providers.\n* Prepare network documentation, diagrams, and incident reports.\n\n**Qualifications**\n\n**Required Qualifications**\n\n* Bachelor's degree in Information Technology, Computer Engineering, or a related field, or equivalent experience.\n* At least 2–3 years of experience in network engineering or network administration.\n* Hands-on experience with FortiGate firewalls and Fortinet networking technologies.\n* Knowledgeable in structured network cabling, wiring, cable termination, and network installation.\n* Experience in network switches, VLANs, routing, LAN/WAN, and VPN configuration.\n* Strong troubleshooting and analytical skills.\n* Willingness to travel within Cebu for onsite technical requirements.\n* Able to work independently and manage network infrastructure tasks.\n\n**Preferred Qualifications**\n\n* Fortinet NSE 4, FCP – Network Security, or equivalent certification.\n* CCNA certification or equivalent networking knowledge.\n* Experience with FortiSwitch, FortiAP, and FortiManager.\n* Experience in enterprise or BPO network infrastructure.\n* Knowledge of network monitoring tools such as Zabbix, PRTG, or SolarWinds.\n* Experience with fiber optic cabling and basic fiber troubleshooting.\n\n**Key Skills**\n\n* Fortinet Firewall Administration\n* Network Cabling & Wiring\n* Structured Cabling\n* Network Infrastructure Deployment\n* VLAN & Routing Configuration\n* VPN Configuration\n* Network Troubleshooting\n* Firewall Security Policies\n* LAN/WAN Administration\n* Network Documentation\n\n**Work Arrangement**\n\nThe position follows a Onsite work setup, combining remote network administration with onsite technical activities. The candidate must be willing to travel within Cebu for infrastructure deployment, network troubleshooting, and maintenance activities as needed.\n\nPay: Php35,000.00 - Php40,000.00 per month\n\nWork Location: In person",
-      "salary": "$35k–$40k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Systemantech",
-      "title": "WAN Network Engineer",
-      "location": "Makati, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=b7da24e6373dc822",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Systemantech-1",
-      "date_posted": "2026-12-23",
-      "description": "MAIN RESPONSIBILITIES:\n\n* Provides the Wide Area Network (WAN) infrastructure of the bank with regards to the standard requirement and\n\nmonitors its availability, performance and capacity.\n\n* Manages the WAN infrastructure resources life cycle: acquisition, installation and testing, maintenance\n\n(including licenses, updates and upgrades), repair and transfer, disconnection and inventory - according to the  \nstandard procedures.\n\n* Ensures that the safety and security measures on the physical, environmental and logical components of the\n\nwide area network infrastructure are in compliance to the policies of the bank’s various regulatory bodies.\n\n* Complies with the availability of the WAN infrastructure to user as per the Service Level Agreement.\n* Controls the bank’s Telecommunication (TelCo) Backhauls, Remote Sites IP-VPN, and Network Monitoring\n\nSystem (NMS).\n\n* Provides and controls IP Addressing, IP Routing and WAN Segmentation including accurate issuance and\n\ninventory. Monitoring\n\n* Fabricates, maintains and repairs network cables and equipments including their accurate issuance and\n\ninventory.\n\n* Provides facility provisioning (including, but not limited to in-house cabling) for new WAN connections including\n\nremote sites’ transfers alike.\n\n* Conducts periodic Health Check of WAN equipment in the network room.\n* Monitors, investigates, escalates and restores downtime connection of remote sites.\n* Identifies the cause and time frame of network outage of remote sites as well as the actions taken for restoration\n\nof the same.\n\n* Coordinates with other technical support, third party support and TelCo service provider support for joint\n\nresolution of wide area networking problems.\n\n* Reports daily remote sites’ downtime and uptime connection to affected users.\n* Performs periodic TelCo auto fail-over network connection testing.\n* Coordinates with the bank’s financial accounting team and TelCo service provider on the financial rebates during\n\nextended TelCo-related network outage.\n\n* Suggests network products, services, standards and practices to support the bank’s network requirements.\n* Adheres to policies and procedures for efficient and appropriate network management.\n* Suggests service improvements and process streamlining.\n* Stays abreast of new technologies emerging in the industry.\n\nOTHER RESPONSIBILITIES:\n\n* Participates in the 24/7 user support, if required.\n* Adheres to the provisions of the bank's Code of Conduct and Discipline.\n* Reports any fraudulent, suspicious acts or unlawful activities / transactions immediately to immediate head to\n\npreempt potential risks to the bank.\n\n* Attends training and seminars deemed necessary such as BMI's, CORE-PRO, Vision Casting & Culture\n\nBuilding, Anti-Money Laundering Act (AMLA) Training and others related to the position.\n\n* Maintain cleanliness and orderliness in the work station.\n* Ensures proper upkeep/maintenance of assigned equipment.\n* Uses Unit resources, i.e., utilities, supplies, judiciously.\n* Performs other functions that may be assigned from time to time.\n\nQUALIFICATION REQUIREMENTS:\n\n* Bachelor's Degree in Information Technology, Computer Science or Engineering\n\n(Computer/Telecommunication/Electronic) or any related field.\n\n* Must have at least two (2) years of work experience in Information Technology configuring, deploying, installing,\n\ntroubleshooting and repairing the network infrastructure including, but not limited to Local Area Network (LAN),  \nWide Area Network (WAN), Wireless LAN, Virtual LAN, IPVPN, Intranet and Internet.\n\n* Knowledge in IT infrastructure particularly in banking institution.\n* Good network infrastructure-related skills including, but not limited to configuration, deployment, installation,\n\ntroubleshooting and repair of network connectivity, hardware and software.\n\n* Knowledge in managing Local Area and Wide Area Networks including, but not limited to Core LAN/VLAN\n\nSwitches, Network Monitoring System (NMS), Telecommunication Backhauls and Remote Sites IP-VPN.\n\n* Experience in providing effective customer service over the telephone, email, and in person.\n* Knowledge in Computer fundamentals: Desktop, Peripherals, OS, MS Office, Open Office\n* Certification in any or all of the following is an advantage:\n* CompTIA Network+\n* Cisco CCNA, Cisco CCNP\n\nPay: Php19,000.00 - Php25,000.00 per month\n\nBenefits:\n\n* Company Christmas gift\n* Company events\n* Opportunities for promotion\n* Promotion to permanent employee\n\nWork Location: In person",
-      "salary": "$19k–$25k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
