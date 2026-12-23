@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 21:07 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-23 01:37 UTC",
+  "total": 3,
+  "new_count": 1,
   "jobs": [
     {
       "company": "We Support Incorporated",
@@ -38,7 +38,44 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Indeed"
+    },
+    {
+      "company": "Office Beacon (Philippines) Inc",
+      "title": "IT Support Engineer",
+      "location": "Clark Freeport Zone, P03, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=1fc5284cb68913b3",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Office-Beacon-(philippines)-Inc",
+      "date_posted": "2026-12-22",
+      "description": "**Job Description**\n\n* Manage hardware assets and maintain and update the inventory system.\n* Track devices assigned to employees.\n* Assist with physical inventory activities.\n* Set up and deploy new PCs and other hardware requests.\n* Troubleshoot hardware issues, provide necessary recommendations to authorized personnel, and replace defective parts as needed.\n* Prepare and provide hardware accountability documents.\n* Implement system data backups.\n* Develop and maintain documentation for support procedures and troubleshooting guides.\n* Create support SOPs and update the knowledge base.\n* Ensure timely ticket resolution and closure, and escalate unresolved issues when necessary.\n* Review and verify clearance forms of resigned employees before processing their release.\n* Track device lifecycles, warranties, and replacements.\n* Respond to email follow-ups and escalations in a timely manner.\n* Assist IT teams, including Systems Administrators and Network Administrators, with IT projects.\n* Provide escalated technical support to end-users.\n* Assist with minor network-related issues and escalate major incidents to the Network Team when necessary.\n\n**Qualifications**\n\n* Bachelor's degree or equivalent in Information Technology.\n* Minimum of 1–2 years of experience in IT Support or a related role.\n* Knowledge of computer hardware troubleshooting.\n* Proficiency in Windows OS.\n* Basic knowledge of Mac OS.\n* Basic knowledge of LAN/WAN.\n* Eagerness to learn and adapt in a fast-paced environment.\n* Ability to work independently and collaboratively as part of a team.\n* Ability to maintain the confidentiality of company information.\n* Strong motivation and initiative in problem-solving.\n* Strong analytical and problem-solving skills.\n* Willingness to work on a graveyard shift and rotating shifts.\n\nBenefits:\n\n* Company events\n* Free parking\n* On-site parking\n* Paid training\n\nWork Location: In person",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Office Beacon (Philippines) Inc",
+      "title": "IT Support Engineer",
+      "location": "Clark Freeport Zone, P03, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=1fc5284cb68913b3",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Office-Beacon-(philippines)-Inc",
+      "date_posted": "2026-12-22",
+      "description": "**Job Description**\n\n* Manage hardware assets and maintain and update the inventory system.\n* Track devices assigned to employees.\n* Assist with physical inventory activities.\n* Set up and deploy new PCs and other hardware requests.\n* Troubleshoot hardware issues, provide necessary recommendations to authorized personnel, and replace defective parts as needed.\n* Prepare and provide hardware accountability documents.\n* Implement system data backups.\n* Develop and maintain documentation for support procedures and troubleshooting guides.\n* Create support SOPs and update the knowledge base.\n* Ensure timely ticket resolution and closure, and escalate unresolved issues when necessary.\n* Review and verify clearance forms of resigned employees before processing their release.\n* Track device lifecycles, warranties, and replacements.\n* Respond to email follow-ups and escalations in a timely manner.\n* Assist IT teams, including Systems Administrators and Network Administrators, with IT projects.\n* Provide escalated technical support to end-users.\n* Assist with minor network-related issues and escalate major incidents to the Network Team when necessary.\n\n**Qualifications**\n\n* Bachelor's degree or equivalent in Information Technology.\n* Minimum of 1–2 years of experience in IT Support or a related role.\n* Knowledge of computer hardware troubleshooting.\n* Proficiency in Windows OS.\n* Basic knowledge of Mac OS.\n* Basic knowledge of LAN/WAN.\n* Eagerness to learn and adapt in a fast-paced environment.\n* Ability to work independently and collaboratively as part of a team.\n* Ability to maintain the confidentiality of company information.\n* Strong motivation and initiative in problem-solving.\n* Strong analytical and problem-solving skills.\n* Willingness to work on a graveyard shift and rotating shifts.\n\nBenefits:\n\n* Company events\n* Free parking\n* On-site parking\n* Paid training\n\nWork Location: In person",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
