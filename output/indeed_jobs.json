@@ -1,44 +1,7 @@
 {
-  "scraped_at": "2026-12-24 09:26 UTC",
-  "total": 2,
+  "scraped_at": "2026-12-24 20:49 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Accion Labs",
-      "title": "Junior DevOps Engineer",
-      "location": "Quezon City, P00, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=6e4ee552025f9dc8",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Accion-Labs",
-      "date_posted": "2026-12-23",
-      "description": "**Job Responsibilities**\n\n* Monitor DevOps environments and assist in identifying system or infrastructure issues.\n* Perform routine system administration, maintenance, and updates in Linux/Unix environments.\n* Assist in managing system configurations and deployment activities using Ansible.\n* Read, modify, and maintain basic Python scripts for routine automation tasks.\n* Support privileged account management, access monitoring, and related PAM activities.\n* Troubleshoot basic system, configuration, and automation-related issues.\n* Coordinate with the DevOps team to resolve technical issues and support ongoing improvements.\n* Maintain technical documentation, scripts, and records of completed activities.\n\n**Qualifications**\n\n* Bachelor's degree in IT, Computer Science, or a related field.\n* **2–5 years of relevant experience in DevOps, IT infrastructure, or system administration.**\n* Basic knowledge of Python scripting and Ansible/Terraform automation.\n* Knowledge of Linux/Unix, system administration, and DevOps practices.\n* Familiarity with access management; PAM experience is an advantage.\n* Good communication, troubleshooting, and problem-solving skills.\n\nPay: Php60,000.00 - Php75,000.00 per month\n\nBenefits:\n\n* Additional leave\n* Company Christmas gift\n* Company events\n* Employee discount\n* Free parking\n* Health insurance\n* Life insurance\n* On-site parking\n* Opportunities for promotion\n* Paid training\n* Pay raise\n* Promotion to permanent employee\n* Work from home\n\nExperience:\n\n* DevOps: 2 years (Preferred)\n* Python: 1 year (Preferred)\n* Ansible: 1 year (Preferred)\n\nWork Location: In person",
-      "salary": "$60k–$75k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "KuddleandCo",
-      "title": "Network Engineer",
-      "location": "Cebu City, P07, Philippines",
-      "url": "https://ph.indeed.com/viewjob?jk=92fcfec71b03303b",
-      "direct_url": "",
-      "company_url": "https://ph.indeed.com/cmp/Kuddleandco",
-      "date_posted": "2026-12-23",
-      "description": "**JOB DESCRIPTION**\n\n**Network Engineer**\n\n**Department:** IT Systems & Infrastructure\n\n**Location:** Cebu, Philippines\n\n**Employment Type:** Full-Time\n\n**Job Summary**\n\nWe are looking for a skilled and hands-on Network Engineer to manage, maintain, and support our network infrastructure across company operations. The ideal candidate should have solid knowledge of Fortinet technologies, network configuration, structured cabling, and network troubleshooting.\n\nThis role requires a combination of remote network administration and onsite technical support, including the ability to travel to company sites within Cebu for network installations, maintenance, and troubleshooting.\n\n**Key Responsibilities**\n\n**Network Infrastructure & Administration**\n\n* Configure, manage, and maintain FortiGate firewalls and Fortinet network security solutions.\n* Perform network configuration, monitoring, and troubleshooting.\n* Manage network switches, VLANs, routing, IP addressing, DHCP, DNS, and LAN/WAN connectivity.\n* Maintain network availability, security, and performance.\n* Implement and support ISP connectivity and network redundancy.\n\n**Structured Cabling & Physical Infrastructure**\n\n* Perform network cabling, wiring, installation, and termination.\n* Install, organize, and maintain UTP cables, patch panels, network racks, and related infrastructure.\n* Perform cable testing, labeling, and troubleshooting.\n* Support network equipment installation, relocation, and deployment.\n* Ensure proper cable management and compliance with infrastructure standards.\n\n**Network Security & Troubleshooting**\n\n* Troubleshoot network connectivity issues, firewall policies, VPN connectivity, and routing problems.\n* Configure and maintain site-to-site and remote-access VPNs.\n* Monitor network performance and investigate outages.\n* Implement network security policies and access controls.\n* Conduct preventive maintenance and firmware upgrades.\n\n**Onsite & Hybrid Support**\n\n* Provide remote network administration and technical support.\n* Conduct onsite network installation, troubleshooting, and maintenance.\n* Travel to company locations within Cebu when required.\n* Coordinate with IT Support, vendors, and ISP providers.\n* Prepare network documentation, diagrams, and incident reports.\n\n**Qualifications**\n\n**Required Qualifications**\n\n* Bachelor's degree in Information Technology, Computer Engineering, or a related field, or equivalent experience.\n* At least 2–3 years of experience in network engineering or network administration.\n* Hands-on experience with FortiGate firewalls and Fortinet networking technologies.\n* Knowledgeable in structured network cabling, wiring, cable termination, and network installation.\n* Experience in network switches, VLANs, routing, LAN/WAN, and VPN configuration.\n* Strong troubleshooting and analytical skills.\n* Willingness to travel within Cebu for onsite technical requirements.\n* Able to work independently and manage network infrastructure tasks.\n\n**Preferred Qualifications**\n\n* Fortinet NSE 4, FCP – Network Security, or equivalent certification.\n* CCNA certification or equivalent networking knowledge.\n* Experience with FortiSwitch, FortiAP, and FortiManager.\n* Experience in enterprise or BPO network infrastructure.\n* Knowledge of network monitoring tools such as Zabbix, PRTG, or SolarWinds.\n* Experience with fiber optic cabling and basic fiber troubleshooting.\n\n**Key Skills**\n\n* Fortinet Firewall Administration\n* Network Cabling & Wiring\n* Structured Cabling\n* Network Infrastructure Deployment\n* VLAN & Routing Configuration\n* VPN Configuration\n* Network Troubleshooting\n* Firewall Security Policies\n* LAN/WAN Administration\n* Network Documentation\n\n**Work Arrangement**\n\nThe position follows a Onsite work setup, combining remote network administration with onsite technical activities. The candidate must be willing to travel within Cebu for infrastructure deployment, network troubleshooting, and maintenance activities as needed.\n\nPay: Php35,000.00 - Php40,000.00 per month\n\nWork Location: In person",
-      "salary": "$35k–$40k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "PHP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
