@@ -1,7 +1,81 @@
 {
-  "scraped_at": "2026-12-25 09:32 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-25 20:47 UTC",
+  "total": 2,
+  "new_count": 2,
+  "jobs": [
+    {
+      "company": "SeaClub Philippines, Siargao",
+      "title": "IT Support Engineer T1 (MSP)",
+      "location": "Alabang, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=392c736c58675165",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Seaclub-Philippines,-Siargao",
+      "date_posted": "2026-12-25",
+      "description": "**Job Summary**\n\nThe IT support Engineer (Tier 1) will provide the first level of support to deliver quality service to customers and be able to meet or even exceed service or operational level agreement (SLA or OLA). This is fulfilled through working with applications or systems to undertake analysis, diagnosis and resolution of problems, which may range from straightforward to more complicated technical issues.\n\n**Duties and Responsibilities**\n\n* Provide first level support to end-users through diagnosing or troubleshooting problems and implementing corrective action either remotely through the phone, remote connectivity or collaborating with IT contacts on site\n* Monitor and respond to alerts and execute restoration procedure in a timely manner on infrastructure\n* Timely isolate the problem, identify and follow correct escalation path for issues not resolved at own level\n* Log on ticketing tool all updates and troubleshooting steps done with complete details that can be comprehended by anyone who reviews or needs to continue working on the ticket\n* Perform tier 1 tasks on servers and network equipments or cloud environment (M365, AWS, Azure and other)\n* Take ownership of user concerns; follow up the status of escalated problems on behalf of the customer and communicate progress or update the ticket in a timely manner\n* Actively monitor ticket assignment for timely resolution of issues or completion of customer concerns\n* Proactively raises possible issues that may arise from existing problems or newly implemented change\n* Demonstrate complete professionalism while handling inquiries or complaints of the customers\n* Properly turn over any pending tasks that need attention during scheduled absence like rest day or vacation leave\n* Participate in project initiatives or efforts as necessary\n\n**Requirements**\n\n* Bachelor's degree in Computer Science, Information Technology, Diploma or a related field (or equivalent work experience).\n* 1-2 years of experience in end users support and support on IT Infrastructure.\n* Experience in supporting Windows-based systems, including servers and clients.\n* Experience in Windows Server administration, Active Directory, Group Policy, M365 and other tools.\n* Solid understanding of networking concepts and protocols (TCP/IP, DNS, DHCP, etc.).\n* Experience in diagnosing and resolving hardware and software issues.\n* Familiarity with virtualization technologies (e.g., Hyper-V, VMware) and cloud platforms (e.g., Azure, AWS).\n* Familiarity with firewall, switching, access point\n* Excellent communication skills to collaborate effectively with team members and provide technical support to clients.\n* Certifications are a plus and not mandatory.\n\nPay: Php40,000.00 - Php45,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Life insurance\n\nWork Location: Hybrid remote in Alabang",
+      "salary": "$40k–$45k/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "PHP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "SeaClub Philippines, Siargao",
+      "title": "System and Network Engineer T2 (MSP)",
+      "location": "Alabang, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=d185616c5bed003a",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Seaclub-Philippines,-Siargao",
+      "date_posted": "2026-12-25",
+      "description": "**Role Overview**\n\nThe Tier 2 Engineer is responsible for the administration, maintenance, and support of both internal and client IT infrastructure, including servers, networks, virtualization platforms, cloud services, and Microsoft 365 environments. This role ensures the reliability, security, and performance of critical business systems through proactive monitoring, troubleshooting, maintenance, and continuous improvement initiatives. The Tier 2 Engineer serves as escalation point for technical issues, delivering timely resolution of incidents and service requests while maintaining a high standard of customer service and operational experience.\n\n**Qualifications and Skills**\n\n* Bachelor's degree in IT, Computer Engineering or similar discipline\n* Experience gained from an MSP or Shared Services company\n* Minimum of 3 years of relevant hands-on experience as T2 support engineer\n* Experience in the following technologies: **Virtualization and Hypervisors**: Microsoft Hyper-V, VMware ESXi / vSphere /vCenter, Proxmox VE, Citrix Hypervisor, KVM-based virtualization environments\n* Experience in the following: Windows Administration, Network Administration, Linux Administration, Microsoft Azure, Microsoft 365Cloud Platforms\n* Experience in troubleshooting and supporting Windows Desktop and Windows Server operating systems\n* Experience in managing and maintaining Active Directory, including Microsoft Entra Connect synchronization\n* Experience in managing DHCP, DNS, and Network Policy Server (NPS/RADIUS) services\n* Deploying, administering, and troubleshooting virtualization platforms, including: Managing virtual machines, virtual networking, storage, snapshots, replication, and high-availability configurations\n* Configuring, managing, and troubleshooting firewalls such as Meraki, FortiGate, and Ubiquiti\n* Administering routing and switching infrastructure, including Cisco Catalyst, Meraki, and Ubiquiti devices\n* Deploying and supporting wireless network solutions using Meraki, Ruckus, and Ubiquiti\n* Managing VPN connectivity, network security, and network performance\n* Understanding and supporting structured cabling and network infrastructure\n* Troubleshooting and maintaining Linux-based operating systems\n* Managing and supporting web servers, including Apache and NGINX\n* Performing Linux system updates, patching, and routine maintenance\n* Experience with Microsoft Azure Infrastructure as a Service (IaaS)\n* Administration and support of Microsoft Entra ID\n* Management and troubleshooting of Exchange Online\n* Experience with other cloud platforms such as Amazon Web Services (AWS) and Google Cloud Platform (GCP)\n* Certifications in the following is an advantage: Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals / Azure Data Fundamentals, CompTIA Server+, CompTIA Network+\n\n**Duties and Responsibilities:**\n\n* Monitor the IT infrastructure (servers, storage, network, etc.) and application using different monitoring tools.\n* Manage incident/ request assigned to the Tier 2 support team.\n* Document customers and problem information in the ticketing system. Updates tickets with appropriate journal entries of activities and closes tickets with resolution entered upon completion of the job.\n* Verify suggested solutions and effectively resolve the customers' issues through verbal or email follow-up.\n* Deploy and implement IT solutions as a project technical resource.\n* Possible business trip to implement infrastructure on premises.\n* Ensure that technical skills are up to date, with the goal of remaining current on new developments affecting the work activities.\n* Other similar ad hoc tasks.\n\n**Work Set-up:**\n\n* Hybrid work arrangement, with a combination of remote and on-site work as required.\n* Work schedules may be adjusted or rotated across different shifts based on business and operational requirements.\n* Availability to provide support outside regular business hours when necessary.\n* Participation in an on-call rotation to support critical systems and major incident responses.\n\nBenefits:\n\n* Health insurance\n* Life insurance\n\nWork Location: Hybrid remote in Alabang",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "SeaClub Philippines, Siargao",
+      "title": "IT Support Engineer T1 (MSP)",
+      "location": "Alabang, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=392c736c58675165",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Seaclub-Philippines,-Siargao",
+      "date_posted": "2026-12-25",
+      "description": "**Job Summary**\n\nThe IT support Engineer (Tier 1) will provide the first level of support to deliver quality service to customers and be able to meet or even exceed service or operational level agreement (SLA or OLA). This is fulfilled through working with applications or systems to undertake analysis, diagnosis and resolution of problems, which may range from straightforward to more complicated technical issues.\n\n**Duties and Responsibilities**\n\n* Provide first level support to end-users through diagnosing or troubleshooting problems and implementing corrective action either remotely through the phone, remote connectivity or collaborating with IT contacts on site\n* Monitor and respond to alerts and execute restoration procedure in a timely manner on infrastructure\n* Timely isolate the problem, identify and follow correct escalation path for issues not resolved at own level\n* Log on ticketing tool all updates and troubleshooting steps done with complete details that can be comprehended by anyone who reviews or needs to continue working on the ticket\n* Perform tier 1 tasks on servers and network equipments or cloud environment (M365, AWS, Azure and other)\n* Take ownership of user concerns; follow up the status of escalated problems on behalf of the customer and communicate progress or update the ticket in a timely manner\n* Actively monitor ticket assignment for timely resolution of issues or completion of customer concerns\n* Proactively raises possible issues that may arise from existing problems or newly implemented change\n* Demonstrate complete professionalism while handling inquiries or complaints of the customers\n* Properly turn over any pending tasks that need attention during scheduled absence like rest day or vacation leave\n* Participate in project initiatives or efforts as necessary\n\n**Requirements**\n\n* Bachelor's degree in Computer Science, Information Technology, Diploma or a related field (or equivalent work experience).\n* 1-2 years of experience in end users support and support on IT Infrastructure.\n* Experience in supporting Windows-based systems, including servers and clients.\n* Experience in Windows Server administration, Active Directory, Group Policy, M365 and other tools.\n* Solid understanding of networking concepts and protocols (TCP/IP, DNS, DHCP, etc.).\n* Experience in diagnosing and resolving hardware and software issues.\n* Familiarity with virtualization technologies (e.g., Hyper-V, VMware) and cloud platforms (e.g., Azure, AWS).\n* Familiarity with firewall, switching, access point\n* Excellent communication skills to collaborate effectively with team members and provide technical support to clients.\n* Certifications are a plus and not mandatory.\n\nPay: Php40,000.00 - Php45,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Life insurance\n\nWork Location: Hybrid remote in Alabang",
+      "salary": "$40k–$45k/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "PHP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "SeaClub Philippines, Siargao",
+      "title": "System and Network Engineer T2 (MSP)",
+      "location": "Alabang, P00, Philippines",
+      "url": "https://ph.indeed.com/viewjob?jk=d185616c5bed003a",
+      "direct_url": "",
+      "company_url": "https://ph.indeed.com/cmp/Seaclub-Philippines,-Siargao",
+      "date_posted": "2026-12-25",
+      "description": "**Role Overview**\n\nThe Tier 2 Engineer is responsible for the administration, maintenance, and support of both internal and client IT infrastructure, including servers, networks, virtualization platforms, cloud services, and Microsoft 365 environments. This role ensures the reliability, security, and performance of critical business systems through proactive monitoring, troubleshooting, maintenance, and continuous improvement initiatives. The Tier 2 Engineer serves as escalation point for technical issues, delivering timely resolution of incidents and service requests while maintaining a high standard of customer service and operational experience.\n\n**Qualifications and Skills**\n\n* Bachelor's degree in IT, Computer Engineering or similar discipline\n* Experience gained from an MSP or Shared Services company\n* Minimum of 3 years of relevant hands-on experience as T2 support engineer\n* Experience in the following technologies: **Virtualization and Hypervisors**: Microsoft Hyper-V, VMware ESXi / vSphere /vCenter, Proxmox VE, Citrix Hypervisor, KVM-based virtualization environments\n* Experience in the following: Windows Administration, Network Administration, Linux Administration, Microsoft Azure, Microsoft 365Cloud Platforms\n* Experience in troubleshooting and supporting Windows Desktop and Windows Server operating systems\n* Experience in managing and maintaining Active Directory, including Microsoft Entra Connect synchronization\n* Experience in managing DHCP, DNS, and Network Policy Server (NPS/RADIUS) services\n* Deploying, administering, and troubleshooting virtualization platforms, including: Managing virtual machines, virtual networking, storage, snapshots, replication, and high-availability configurations\n* Configuring, managing, and troubleshooting firewalls such as Meraki, FortiGate, and Ubiquiti\n* Administering routing and switching infrastructure, including Cisco Catalyst, Meraki, and Ubiquiti devices\n* Deploying and supporting wireless network solutions using Meraki, Ruckus, and Ubiquiti\n* Managing VPN connectivity, network security, and network performance\n* Understanding and supporting structured cabling and network infrastructure\n* Troubleshooting and maintaining Linux-based operating systems\n* Managing and supporting web servers, including Apache and NGINX\n* Performing Linux system updates, patching, and routine maintenance\n* Experience with Microsoft Azure Infrastructure as a Service (IaaS)\n* Administration and support of Microsoft Entra ID\n* Management and troubleshooting of Exchange Online\n* Experience with other cloud platforms such as Amazon Web Services (AWS) and Google Cloud Platform (GCP)\n* Certifications in the following is an advantage: Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals / Azure Data Fundamentals, CompTIA Server+, CompTIA Network+\n\n**Duties and Responsibilities:**\n\n* Monitor the IT infrastructure (servers, storage, network, etc.) and application using different monitoring tools.\n* Manage incident/ request assigned to the Tier 2 support team.\n* Document customers and problem information in the ticketing system. Updates tickets with appropriate journal entries of activities and closes tickets with resolution entered upon completion of the job.\n* Verify suggested solutions and effectively resolve the customers' issues through verbal or email follow-up.\n* Deploy and implement IT solutions as a project technical resource.\n* Possible business trip to implement infrastructure on premises.\n* Ensure that technical skills are up to date, with the goal of remaining current on new developments affecting the work activities.\n* Other similar ad hoc tasks.\n\n**Work Set-up:**\n\n* Hybrid work arrangement, with a combination of remote and on-site work as required.\n* Work schedules may be adjusted or rotated across different shifts based on business and operational requirements.\n* Availability to provide support outside regular business hours when necessary.\n* Participation in an on-call rotation to support critical systems and major incident responses.\n\nBenefits:\n\n* Health insurance\n* Life insurance\n\nWork Location: Hybrid remote in Alabang",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
