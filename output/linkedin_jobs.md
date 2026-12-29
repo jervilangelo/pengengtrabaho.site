@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — PengengTrabaho — PH Cloud & IT Roles
-*Last updated: 2026-12-29 00:20 UTC*
+*Last updated: 2026-12-29 07:16 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [L3 Network Engineer (Onsite-Cebu)](https://www.linkedin.com/jobs/view/4505063398/) — Level Up Recruitment
+- 📍 **Location:** Cebu, Central Visayas, Philippines
+- 🕒 **Posted:** 2026-12-29
